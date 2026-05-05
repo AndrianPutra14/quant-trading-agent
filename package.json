@@ -1,0 +1,22 @@
+{
+  "name": "quant-trading-agent",
+  "version": "1.0.0",
+  "description": "Autonomous Quantitative Trading Agent — Binance Testnet, BTC/USDT, RSI+EMA strategy",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["trading", "binance", "testnet", "quant", "rsi", "ema", "btc"],
+  "author": "AndrianPutra14",
+  "license": "MIT"
+}
